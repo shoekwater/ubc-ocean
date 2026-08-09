@@ -1,0 +1,15 @@
+kagglehub
+pandas
+scikit-learn
+numpy
+Pillow
+matplotlib
+jupyter
+nbconvert
+ipykernel
+
+timm
+# torch/torchvision installed separately with CUDA 12.4 wheels:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch
+torchvision
